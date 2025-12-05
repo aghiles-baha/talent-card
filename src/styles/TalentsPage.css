@@ -1,0 +1,262 @@
+.talents-page {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+.view-controls {
+  display: flex;
+  gap: 10px;
+  justify-content: center;
+  margin-bottom: 40px;
+}
+
+.view-btn {
+  background: white;
+  border: 2px solid var(--border);
+  padding: 10px 20px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 600;
+  color: var(--gray);
+  transition: all 0.3s;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.view-btn:hover {
+  border-color: var(--primary);
+  color: var(--primary);
+}
+
+.view-btn.active {
+  background: var(--primary);
+  color: white;
+  border-color: var(--primary);
+}
+
+.talents-container {
+  animation: fadeIn 0.3s ease-out;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+.talents-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 24px;
+  margin-bottom: 40px;
+}
+
+.no-results {
+  text-align: center;
+  padding: 60px 20px;
+  color: var(--gray);
+}
+
+.no-results p {
+  font-size: 16px;
+  margin-bottom: 8px;
+}
+
+/* Modal Large */
+.modal-content-large {
+  background: white;
+  border-radius: 8px;
+  width: 90vw;
+  max-width: 900px;
+  height: 80vh;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  position: relative;
+  box-shadow: var(--shadow-lg);
+}
+
+.modal-full {
+  display: flex;
+  flex: 1;
+  overflow-y: auto;
+}
+
+.modal-sidebar {
+  width: 200px;
+  background: var(--light);
+  padding: 30px 20px;
+  border-right: 1px solid var(--border);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.modal-sidebar img {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  object-fit: cover;
+  margin-bottom: 15px;
+  border: 3px solid var(--primary);
+}
+
+.modal-sidebar h2 {
+  font-size: 18px;
+  text-align: center;
+  margin-bottom: 8px;
+}
+
+.modal-sidebar .title {
+  font-size: 12px;
+  color: var(--gray);
+  text-align: center;
+  margin-bottom: 15px;
+}
+
+.modal-actions {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  width: 100%;
+  margin-top: 20px;
+}
+
+.modal-main {
+  flex: 1;
+  padding: 30px;
+  overflow-y: auto;
+}
+
+.modal-main section {
+  margin-bottom: 30px;
+}
+
+.modal-main h3 {
+  font-size: 16px;
+  margin-bottom: 15px;
+  color: var(--dark);
+  font-weight: 600;
+}
+
+.modal-main p {
+  color: var(--gray);
+  line-height: 1.6;
+  margin-bottom: 10px;
+}
+
+.skills-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.skill-badge {
+  background: var(--primary-light);
+  color: var(--primary);
+  padding: 6px 14px;
+  border-radius: 16px;
+  font-size: 13px;
+  font-weight: 500;
+}
+
+.languages-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.language-badge {
+  background: #E8F5E9;
+  color: #2E7D32;
+  padding: 6px 14px;
+  border-radius: 16px;
+  font-size: 13px;
+  font-weight: 500;
+}
+
+.projects-showcase {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.project-showcase {
+  background: var(--light);
+  padding: 15px;
+  border-radius: 6px;
+  border-left: 3px solid var(--primary);
+}
+
+.project-showcase h4 {
+  margin-bottom: 8px;
+  color: var(--dark);
+}
+
+.project-showcase p {
+  font-size: 13px;
+  margin-bottom: 8px;
+}
+
+.project-showcase a {
+  color: var(--primary);
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 13px;
+}
+
+.collaboration-list {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.collaboration-list li {
+  color: var(--gray);
+  padding-left: 20px;
+  position: relative;
+}
+
+.collaboration-list li:before {
+  content: '✓';
+  position: absolute;
+  left: 0;
+  color: var(--success);
+  font-weight: bold;
+}
+
+@media (max-width: 768px) {
+  .talents-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .modal-full {
+    flex-direction: column;
+  }
+
+  .modal-sidebar {
+    width: 100%;
+    border-right: none;
+    border-bottom: 1px solid var(--border);
+    flex-direction: row;
+    align-items: center;
+    gap: 20px;
+  }
+
+  .modal-sidebar img {
+    width: 100px;
+    height: 100px;
+    margin: 0;
+  }
+
+  .modal-actions {
+    flex-direction: row;
+    margin-top: 0;
+  }
+}

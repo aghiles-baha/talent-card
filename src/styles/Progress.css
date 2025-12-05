@@ -1,0 +1,53 @@
+.progress-container {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.progress-label {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 13px;
+  font-weight: 500;
+  color: var(--dark);
+}
+
+.progress-percent {
+  color: var(--gray);
+  font-size: 12px;
+}
+
+.progress-bar {
+  width: 100%;
+  height: 8px;
+  background: var(--border);
+  border-radius: 4px;
+  overflow: hidden;
+}
+
+.progress-fill {
+  height: 100%;
+  border-radius: 4px;
+  transition: width 0.3s ease;
+}
+
+.progress-primary {
+  background: var(--primary);
+}
+
+.progress-secondary {
+  background: var(--secondary);
+}
+
+.progress-success {
+  background: var(--success);
+}
+
+.progress-danger {
+  background: var(--danger);
+}
+
+.progress-warning {
+  background: var(--warning);
+}

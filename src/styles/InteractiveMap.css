@@ -1,0 +1,90 @@
+.interactive-map {
+  background: white;
+  border-radius: 8px;
+  padding: 40px;
+  box-shadow: var(--shadow);
+  margin-bottom: 40px;
+}
+
+.interactive-map h2 {
+  text-align: center;
+  margin-bottom: 30px;
+  font-size: 28px;
+  color: var(--dark);
+}
+
+.map-svg {
+  display: block;
+  margin: 0 auto 30px;
+  border-radius: 8px;
+  background: white;
+  border: 1px solid var(--border);
+}
+
+.cluster-node {
+  transition: all 0.3s;
+  cursor: pointer;
+}
+
+.cluster-node:hover {
+  filter: brightness(1.2);
+  opacity: 1 !important;
+}
+
+.cluster-label {
+  font-size: 11px;
+  font-weight: 600;
+  color: white;
+  pointer-events: none;
+}
+
+.map-legend {
+  padding: 20px;
+  background: var(--light);
+  border-radius: 6px;
+}
+
+.map-legend h3 {
+  font-size: 16px;
+  margin-bottom: 15px;
+  color: var(--dark);
+}
+
+.legend-items {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.legend-item {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.legend-color {
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  flex-shrink: 0;
+}
+
+.legend-note {
+  color: var(--gray);
+  font-size: 13px;
+  margin: 10px 0 0 42px;
+  padding-top: 10px;
+  border-top: 1px solid var(--border);
+}
+
+@media (max-width: 768px) {
+  .interactive-map {
+    padding: 20px;
+  }
+
+  .map-svg {
+    width: 100%;
+    max-width: 100%;
+    height: auto;
+  }
+}
